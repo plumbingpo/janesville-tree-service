@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://janesvilletreeservices.com/sitemap.xml
